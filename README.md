@@ -4,6 +4,7 @@ My handles:
 1. Codeforces- https://codeforces.com/profile/ali_omar_nafiz
 2. VJudge- https://vjudge.net/user/ali_omar_nafiz
 3. AtCoder- https://atcoder.jp/users/ali_omar_nafiz
-4. Spoj- https://www.spoj.com/users/ali_omar_nafiz/
-5. CodeChef- https://www.codechef.com/users/ali_omar_nafiz
-6. LeetCode- https://leetcode.com/u/ali_omar_nafiz/
+4. CSES- https://cses.fi/user/ali_omar_nafiz
+5. Spoj- https://www.spoj.com/users/ali_omar_nafiz/
+6. CodeChef- https://www.codechef.com/users/ali_omar_nafiz
+7. LeetCode- https://leetcode.com/u/ali_omar_nafiz/
